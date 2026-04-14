@@ -1,4 +1,0 @@
-[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::topic_callback(const BunkerStatus&) const[m[K’:
-[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:27:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
-   27 |   void topic_callback([01;35m[Kconst bunker_msgs::msg::BunkerStatus & msg[m[K) const
-      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K

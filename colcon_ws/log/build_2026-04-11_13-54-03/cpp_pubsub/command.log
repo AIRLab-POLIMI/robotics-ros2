@@ -1,3 +1,0 @@
-Invoking command in '/home/robotics/colcon_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/cpp_pubsub
-Invoked command in '/home/robotics/colcon_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/cpp_pubsub
-Invoking command in '/home/robotics/colcon_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/cpp_pubsub -- -j22 -l22

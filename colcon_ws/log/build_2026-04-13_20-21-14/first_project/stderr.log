@@ -1,7 +1,0 @@
-[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::odometry_callback(const BunkerStatus&)[m[K’:
-[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:62:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krpm_rear_right[m[K’ [[01;35m[K-Wunused-variable[m[K]
-   62 |     float [01;35m[Krpm_rear_right[m[K  = msg.actuator_states[2].rpm;  // uguale a 0
-      |           [01;35m[K^~~~~~~~~~~~~~[m[K
-[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:63:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krpm_rear_left[m[K’ [[01;35m[K-Wunused-variable[m[K]
-   63 |     float [01;35m[Krpm_rear_left[m[K   = msg.actuator_states[3].rpm;  // uguale a 0
-      |           [01;35m[K^~~~~~~~~~~~~[m[K

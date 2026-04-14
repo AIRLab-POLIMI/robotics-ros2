@@ -1,8 +1,0 @@
-{
-  "package_name": "bunker_msgs",
-  "non_idl_tuples": [
-    "/home/robotics/colcon_ws/src/bunker_msgs:msg/BunkerActuatorState.msg",
-    "/home/robotics/colcon_ws/src/bunker_msgs:msg/BunkerRCState.msg",
-    "/home/robotics/colcon_ws/src/bunker_msgs:msg/BunkerStatus.msg"
-  ]
-}

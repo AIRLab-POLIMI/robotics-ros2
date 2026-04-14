@@ -1,4 +1,0 @@
-Invoking command in '/home/robotics/colcon_ws/build/cpp_tf_showcase': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/cpp_tf_showcase -- -j22 -l22
-Invoked command in '/home/robotics/colcon_ws/build/cpp_tf_showcase' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/cpp_tf_showcase -- -j22 -l22
-Invoking command in '/home/robotics/colcon_ws/build/cpp_tf_showcase': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/cpp_tf_showcase
-Invoked command in '/home/robotics/colcon_ws/build/cpp_tf_showcase' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/cpp_tf_showcase
