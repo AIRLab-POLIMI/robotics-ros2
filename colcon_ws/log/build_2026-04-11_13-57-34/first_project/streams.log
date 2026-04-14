@@ -1,0 +1,10 @@
+[0.035s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.107s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[0.331s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:9:10:[m[K [01;31m[Kfatal error: [m[Knav_msgs/msg/Odometry.hpp: No such file or directory
+[0.331s]     9 | #include [01;31m[K"nav_msgs/msg/Odometry.hpp"[m[K
+[0.331s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.331s] compilation terminated.
+[0.335s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[0.335s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[0.336s] gmake: *** [Makefile:146: all] Error 2
+[0.341s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

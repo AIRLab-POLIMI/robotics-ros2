@@ -1,0 +1,10 @@
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/uninstall.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/first_project_uninstall.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/odometer.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/test.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/edit_cache.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/rebuild_cache.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/list_install_components.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/install.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/install/local.dir
+/home/robotics/colcon_ws/build/first_project/CMakeFiles/install/strip.dir

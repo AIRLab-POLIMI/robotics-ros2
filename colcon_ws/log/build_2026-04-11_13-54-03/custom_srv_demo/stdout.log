@@ -1,0 +1,105 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/robotics/colcon_ws/build/custom_srv_demo
+[  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  5%] Built target ament_cmake_python_copy_custom_srv_demo
+[  5%] Built target custom_srv_demo__cpp
+[  8%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 11%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 17%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_generator_c.dir/rosidl_generator_c/custom_srv_demo/srv/detail/can_move__functions.c.o[0m
+[ 20%] [32m[1mLinking C shared library libcustom_srv_demo__rosidl_generator_c.so[0m
+[ 20%] Built target custom_srv_demo__rosidl_generator_c
+running egg_info
+[ 22%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+creating custom_srv_demo.egg-info
+writing custom_srv_demo.egg-info/PKG-INFO
+writing dependency_links to custom_srv_demo.egg-info/dependency_links.txt
+writing top-level names to custom_srv_demo.egg-info/top_level.txt
+writing manifest file 'custom_srv_demo.egg-info/SOURCES.txt'
+reading manifest file 'custom_srv_demo.egg-info/SOURCES.txt'
+[ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+writing manifest file 'custom_srv_demo.egg-info/SOURCES.txt'
+[ 28%] Built target ament_cmake_python_build_custom_srv_demo_egg
+[ 31%] [32mBuilding CXX object CMakeFiles/custom_srv_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_srv_demo/srv/detail/can_move__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/custom_srv_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_srv_demo/srv/can_move__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/custom_srv_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_srv_demo/srv/can_move__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/custom_srv_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_srv_demo/srv/detail/can_move__type_support_c.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/custom_srv_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_srv_demo/srv/detail/dds_fastrtps/can_move__type_support.cpp.o[0m
+[ 45%] [32m[1mLinking CXX shared library libcustom_srv_demo__rosidl_typesupport_c.so[0m
+[ 48%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_srv_demo/srv/detail/can_move__type_support.c.o[0m
+[ 51%] [32m[1mLinking C shared library libcustom_srv_demo__rosidl_typesupport_introspection_c.so[0m
+[ 51%] Built target custom_srv_demo__rosidl_typesupport_c
+[ 51%] Built target custom_srv_demo__rosidl_typesupport_introspection_c
+[ 54%] [32m[1mLinking CXX shared library libcustom_srv_demo__rosidl_typesupport_introspection_cpp.so[0m
+[ 54%] Built target custom_srv_demo__rosidl_typesupport_introspection_cpp
+[ 57%] [32m[1mLinking CXX shared library libcustom_srv_demo__rosidl_typesupport_cpp.so[0m
+[ 60%] [32m[1mLinking CXX shared library libcustom_srv_demo__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 62%] [32m[1mLinking CXX shared library libcustom_srv_demo__rosidl_typesupport_fastrtps_c.so[0m
+[ 62%] Built target custom_srv_demo__rosidl_typesupport_cpp
+[ 65%] [32mBuilding CXX object CMakeFiles/can_move_server.dir/src/can_move_server.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/can_move_client.dir/src/can_move_client.cpp.o[0m
+[ 68%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_c
+[ 68%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_cpp
+[ 68%] Built target custom_srv_demo
+[ 71%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 71%] Built target custom_srv_demo__py
+[ 74%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_generator_py.dir/rosidl_generator_py/custom_srv_demo/srv/_can_move_s.c.o[0m
+[ 77%] [32m[1mLinking C shared library rosidl_generator_py/custom_srv_demo/libcustom_srv_demo__rosidl_generator_py.so[0m
+[ 77%] Built target custom_srv_demo__rosidl_generator_py
+[ 80%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 82%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 85%] [32mBuilding C object CMakeFiles/custom_srv_demo__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_c.c.o[0m
+[ 88%] [32m[1mLinking C shared library rosidl_generator_py/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 91%] [32m[1mLinking C shared library rosidl_generator_py/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 91%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_c__pyext
+[ 91%] Built target custom_srv_demo__rosidl_typesupport_c__pyext
+[ 94%] [32m[1mLinking C shared library rosidl_generator_py/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 94%] Built target custom_srv_demo__rosidl_typesupport_introspection_c__pyext
+[ 97%] [32m[1mLinking CXX executable can_move_client[0m
+[100%] [32m[1mLinking CXX executable can_move_server[0m
+[100%] Built target can_move_client
+[100%] Built target can_move_server

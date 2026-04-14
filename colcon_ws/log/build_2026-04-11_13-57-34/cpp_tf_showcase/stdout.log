@@ -1,0 +1,31 @@
+[35m[1mConsolidate compiler generated dependencies of target sensor_static_tf_broadcaster[0m
+[35m[1mConsolidate compiler generated dependencies of target tf_lookup_demo[0m
+[35m[1mConsolidate compiler generated dependencies of target turtle_tf_broadcaster[0m
+[ 33%] Built target sensor_static_tf_broadcaster
+[ 66%] Built target tf_lookup_demo
+[100%] Built target turtle_tf_broadcaster
+-- Install configuration: ""
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/turtle_tf_broadcaster
+-- Set runtime path of "/home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/turtle_tf_broadcaster" to ""
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/sensor_static_tf_broadcaster
+-- Set runtime path of "/home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/sensor_static_tf_broadcaster" to ""
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/tf_lookup_demo
+-- Set runtime path of "/home/robotics/colcon_ws/install/cpp_tf_showcase/lib/cpp_tf_showcase/tf_lookup_demo" to ""
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/launch
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/launch/tf_showcase.launch.py
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/launch/tf_showcase2.launch.py
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/ament_index/resource_index/package_run_dependencies/cpp_tf_showcase
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/ament_index/resource_index/parent_prefix_path/cpp_tf_showcase
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/environment/ament_prefix_path.sh
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/environment/ament_prefix_path.dsv
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/environment/path.sh
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/environment/path.dsv
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/local_setup.bash
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/local_setup.sh
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/local_setup.zsh
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/local_setup.dsv
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/package.dsv
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/ament_index/resource_index/packages/cpp_tf_showcase
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/cmake/cpp_tf_showcaseConfig.cmake
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/cmake/cpp_tf_showcaseConfig-version.cmake
+-- Installing: /home/robotics/colcon_ws/install/cpp_tf_showcase/share/cpp_tf_showcase/package.xml

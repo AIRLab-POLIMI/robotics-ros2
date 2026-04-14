@@ -1,0 +1,27 @@
+[0.016s] Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+[0.036s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.191s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.226s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.228s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.234s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.244s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.256s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.289s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.291s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.435s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.486s] [31mCMake Error at CMakeLists.txt:19 (install):
+[0.486s]   install TARGETS given target "my_node" which does not exist.
+[0.486s] 
+[0.486s] [0m
+[0.551s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:53 (message):
+[0.551s]   ament_package_xml() package name 'test_package' in '/package.xml' does not
+[0.551s]   match current PROJECT_NAME 'my_package'.  You must call project() with the
+[0.551s]   same package name before.
+[0.551s] Call Stack (most recent call first):
+[0.551s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)
+[0.551s]   CMakeLists.txt:23 (ament_package)
+[0.552s] 
+[0.552s] [0m
+[0.552s] -- Configuring incomplete, errors occurred!
+[0.552s] See also "/home/robotics/colcon_ws/build/test_package/CMakeFiles/CMakeOutput.log".
+[0.564s] Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package

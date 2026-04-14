@@ -1,0 +1,6 @@
+Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/test_package -- -j22 -l22
+Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/test_package -- -j22 -l22
+Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/test_package
+Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/test_package

@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[100%] [32m[1mLinking CXX executable odometer[0m
+[100%] Built target odometer
+-- Install configuration: ""
+-- Installing: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+-- Set runtime path of "/home/robotics/colcon_ws/install/first_project/lib/first_project/odometer" to ""
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml

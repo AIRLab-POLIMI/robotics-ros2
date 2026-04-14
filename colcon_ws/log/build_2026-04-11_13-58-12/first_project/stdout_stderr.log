@@ -1,0 +1,47 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In constructor ‘[01m[KOdometer::Odometer()[m[K’:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:20:27:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   20 |     subscription_ = this->[01;31m[Kcreate_subscription<bunker_msgs/msg/bunker_status>[m[K("/bunker_status", 10, std::bind(&Odometer::topic_callback, this, _1));
+      |                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:20:77:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KOdometer::create_subscription<<expression error> >(const char [15], int, std::_Bind_helper<false, void (Odometer::*)(const bunker_msgs::msg::BunkerStatus_<std::allocator<void> >&) const, Odometer*, const std::_Placeholder<1>&>::type)[m[K’
+   20 |     subscription_ = [01;31m[Kthis->create_subscription<bunker_msgs/msg/bunker_status>("/bunker_status", 10, std::bind(&Odometer::topic_callback, this, _1))[m[K;
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:6[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  219 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:20:77:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   20 |     subscription_ = [01;31m[Kthis->create_subscription<bunker_msgs/msg/bunker_status>("/bunker_status", 10, std::bind(&Odometer::topic_callback, this, _1))[m[K;
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:21:56:[m[K [01;31m[Kerror: [m[K‘[01m[Kodometry[m[K’ is not a member of ‘[01m[Knav_msgs::msg[m[K’; did you mean ‘[01m[KOdometry[m[K’?
+   21 |     publisher_ = this->create_publisher<nav_msgs::msg::[01;31m[Kodometry[m[K>("/project_odom", 10);
+      |                                                        [01;31m[K^~~~~~~~[m[K
+      |                                                        [32m[KOdometry[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:21:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KOdometer::create_publisher<<expression error> >(const char [14], int)[m[K’
+   21 |     publisher_ = [01;31m[Kthis->create_publisher<nav_msgs::msg::odometry>("/project_odom", 10)[m[K;
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:6[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  195 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:21:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   21 |     publisher_ = [01;31m[Kthis->create_publisher<nav_msgs::msg::odometry>("/project_odom", 10)[m[K;
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:22:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kon_timer[m[K’ is not a member of ‘[01m[KOdometer[m[K’
+   22 |     timer_ = this->create_wall_timer(500ms, std::bind(&Odometer::[01;31m[Kon_timer[m[K, this));
+      |                                                                  [01;31m[K^~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::topic_callback(const BunkerStatus&) const[m[K’:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:27:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   27 |   void topic_callback([01;35m[Kconst bunker_msgs::msg::BunkerStatus & msg[m[K) const
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

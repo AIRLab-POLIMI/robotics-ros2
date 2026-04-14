@@ -1,0 +1,7 @@
+[0.022s] Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+[0.104s] [31mCMake Error at CMakeLists.txt:15:
+[0.104s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.104s] 
+[0.104s] [0m
+[0.104s] -- Configuring incomplete, errors occurred!
+[0.112s] Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package

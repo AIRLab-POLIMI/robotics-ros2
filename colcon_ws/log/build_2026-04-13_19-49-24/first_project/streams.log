@@ -1,0 +1,36 @@
+[0.017s] Invoking command in '/home/robotics/colcon_ws/build/first_project': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.061s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.231s] -- Found bunker_msgs: 0.1.0 (/home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake)
+[0.271s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.275s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.284s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.300s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.320s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.373s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.419s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.465s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.467s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.649s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.775s] -- Configuring done
+[0.790s] -- Generating done
+[0.794s] -- Build files have been written to: /home/robotics/colcon_ws/build/first_project
+[0.833s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[0.872s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[3.490s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::odometry_callback(const BunkerStatus&)[m[K’:
+[3.490s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:60:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst BunkerStatus[m[K’ {aka ‘[01m[Kconst struct bunker_msgs::msg::BunkerStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kright_odomter[m[K’
+[3.490s]    60 |     double vr = msg.[01;31m[Kright_odomter[m[K;
+[3.490s]       |                     [01;31m[K^~~~~~~~~~~~~[m[K
+[3.490s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:61:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst BunkerStatus[m[K’ {aka ‘[01m[Kconst struct bunker_msgs::msg::BunkerStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kleft_odomter[m[K’
+[3.490s]    61 |     double vl = msg.[01;31m[Kleft_odomter[m[K;
+[3.490s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[3.495s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:66:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx[m[K’ was not declared in this scope; did you mean ‘[01m[Kv[m[K’?
+[3.495s]    66 |     [01;31m[Kvx[m[K = (vr + vl) / 2.0;
+[3.495s]       |     [01;31m[K^~[m[K
+[3.495s]       |     [32m[Kv[m[K
+[3.496s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:63:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.497s]    63 |     float [01;35m[Kv[m[K = 0;
+[3.497s]       |           [01;35m[K^[m[K
+[6.100s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[6.101s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[6.101s] gmake: *** [Makefile:146: all] Error 2
+[6.105s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

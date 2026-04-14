@@ -1,0 +1,155 @@
+[0.027s] Invoking command in '/home/robotics/colcon_ws/build/custom_srv_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/custom_srv_demo -- -j22 -l22
+[0.089s] [  2%] Built target custom_srv_demo__cpp
+[0.089s] [ 11%] Built target custom_srv_demo__rosidl_generator_c
+[0.101s] [ 11%] Built target ament_cmake_python_copy_custom_srv_demo
+[0.122s] [ 20%] Built target custom_srv_demo__rosidl_typesupport_cpp
+[0.122s] [ 28%] Built target custom_srv_demo__rosidl_typesupport_introspection_c
+[0.122s] [ 37%] Built target custom_srv_demo__rosidl_typesupport_c
+[0.124s] [ 45%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_cpp
+[0.128s] [ 54%] Built target custom_srv_demo__rosidl_typesupport_introspection_cpp
+[0.135s] [ 62%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_c
+[0.157s] [ 68%] Built target can_move_server
+[0.158s] [ 74%] Built target can_move_client
+[0.162s] [ 74%] Built target custom_srv_demo
+[0.190s] [ 77%] Built target custom_srv_demo__py
+[0.223s] [ 82%] Built target custom_srv_demo__rosidl_generator_py
+[0.250s] [ 88%] Built target custom_srv_demo__rosidl_typesupport_c__pyext
+[0.252s] [100%] Built target custom_srv_demo__rosidl_typesupport_introspection_c__pyext
+[0.252s] [100%] Built target custom_srv_demo__rosidl_typesupport_fastrtps_c__pyext
+[0.360s] running egg_info
+[0.361s] writing custom_srv_demo.egg-info/PKG-INFO
+[0.361s] writing dependency_links to custom_srv_demo.egg-info/dependency_links.txt
+[0.361s] writing top-level names to custom_srv_demo.egg-info/top_level.txt
+[0.363s] reading manifest file 'custom_srv_demo.egg-info/SOURCES.txt'
+[0.457s] writing manifest file 'custom_srv_demo.egg-info/SOURCES.txt'
+[0.491s] [100%] Built target ament_cmake_python_build_custom_srv_demo_egg
+[0.508s] Invoked command in '/home/robotics/colcon_ws/build/custom_srv_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/custom_srv_demo -- -j22 -l22
+[0.511s] Invoking command in '/home/robotics/colcon_ws/build/custom_srv_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/custom_srv_demo
+[0.524s] -- Install configuration: ""
+[0.524s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/ament_index/resource_index/rosidl_interfaces/custom_srv_demo
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg/rosidl_generator_c__visibility_control.h
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__struct.h
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__functions.h
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__type_support.h
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__functions.c
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/can_move.h
+[0.525s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/library_path.sh
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/library_path.dsv
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_generator_c.so
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__rosidl_typesupport_fastrtps_c.h
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_fastrtps_c.so
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.526s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/can_move.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__builder.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__type_support.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__traits.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__struct.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/dds_fastrtps
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__rosidl_typesupport_fastrtps_cpp.hpp
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_fastrtps_cpp.so
+[0.527s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__rosidl_typesupport_introspection_c.h
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__type_support.c
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_introspection_c.so
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_c.so
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__type_support.cpp
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/include/custom_srv_demo/custom_srv_demo/srv/detail/can_move__rosidl_typesupport_introspection_cpp.hpp
+[0.528s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_introspection_cpp.so
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_typesupport_cpp.so
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/pythonpath.sh
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/pythonpath.dsv
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo-0.0.0-py3.10.egg-info
+[0.529s] -- Installing: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.529s] -- Installing: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo-0.0.0-py3.10.egg-info/top_level.txt
+[0.529s] -- Installing: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo-0.0.0-py3.10.egg-info/PKG-INFO
+[0.529s] -- Installing: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.529s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/libcustom_srv_demo__rosidl_generator_py.so
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_introspection_c.c
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/srv
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/srv/_can_move.py
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/srv/_can_move_s.c
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/srv/__init__.py
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/_custom_srv_demo_s.ep.rosidl_typesupport_c.c
+[0.530s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/__init__.py
+[0.565s] Listing '/home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo'...
+[0.566s] Listing '/home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/srv'...
+[0.571s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.571s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.572s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/local/lib/python3.10/dist-packages/custom_srv_demo/custom_srv_demo_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.572s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/libcustom_srv_demo__rosidl_generator_py.so
+[0.572s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/srv/CanMove.idl
+[0.572s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/srv/CanMove.srv
+[0.573s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/srv/CanMove_Request.msg
+[0.573s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/srv/CanMove_Response.msg
+[0.573s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/custom_srv_demo/can_move_server
+[0.573s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/lib/custom_srv_demo/can_move_client
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/ament_index/resource_index/package_run_dependencies/custom_srv_demo
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/ament_index/resource_index/parent_prefix_path/custom_srv_demo
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/ament_prefix_path.sh
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/ament_prefix_path.dsv
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/path.sh
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/environment/path.dsv
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/local_setup.bash
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/local_setup.sh
+[0.574s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/local_setup.zsh
+[0.575s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/local_setup.dsv
+[0.575s] -- Installing: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/package.dsv
+[0.575s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/ament_index/resource_index/packages/custom_srv_demo
+[0.575s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_generator_cExport.cmake
+[0.576s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_generator_cExport-noconfig.cmake
+[0.576s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_typesupport_fastrtps_cExport.cmake
+[0.576s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.576s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_generator_cppExport.cmake
+[0.577s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.577s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.579s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_introspection_cExport.cmake
+[0.579s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.580s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_cExport.cmake
+[0.581s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_cExport-noconfig.cmake
+[0.581s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_introspection_cppExport.cmake
+[0.581s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.581s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_cppExport.cmake
+[0.581s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demo__rosidl_typesupport_cppExport-noconfig.cmake
+[0.582s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_generator_pyExport.cmake
+[0.582s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/export_custom_srv_demo__rosidl_generator_pyExport-noconfig.cmake
+[0.582s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/rosidl_cmake-extras.cmake
+[0.582s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.583s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/ament_cmake_export_libraries-extras.cmake
+[0.583s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/ament_cmake_export_targets-extras.cmake
+[0.583s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.583s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.584s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.584s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demoConfig.cmake
+[0.584s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/cmake/custom_srv_demoConfig-version.cmake
+[0.584s] -- Up-to-date: /home/robotics/colcon_ws/install/custom_srv_demo/share/custom_srv_demo/package.xml
+[0.590s] Invoked command in '/home/robotics/colcon_ws/build/custom_srv_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/custom_srv_demo

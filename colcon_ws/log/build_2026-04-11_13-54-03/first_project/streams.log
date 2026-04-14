@@ -1,0 +1,47 @@
+[0.014s] Invoking command in '/home/robotics/colcon_ws/build/first_project': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/robotics/colcon_ws/src/first_project -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/first_project
+[0.096s] -- The C compiler identification is GNU 11.4.0
+[0.180s] -- The CXX compiler identification is GNU 11.4.0
+[0.191s] -- Detecting C compiler ABI info
+[0.315s] -- Detecting C compiler ABI info - done
+[0.324s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.324s] -- Detecting C compile features
+[0.325s] -- Detecting C compile features - done
+[0.329s] -- Detecting CXX compiler ABI info
+[0.447s] -- Detecting CXX compiler ABI info - done
+[0.454s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.454s] -- Detecting CXX compile features
+[0.455s] -- Detecting CXX compile features - done
+[0.459s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.675s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.798s] -- Found bunker_msgs: 0.1.0 (/home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake)
+[0.855s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.864s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.877s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.893s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.929s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.027s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.091s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[1.193s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.201s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.352s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.419s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.495s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.512s] -- Looking for pthread.h
+[1.615s] -- Looking for pthread.h - found
+[1.616s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.738s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.739s] -- Found Threads: TRUE  
+[1.871s] -- Configuring done
+[1.881s] -- Generating done
+[1.885s] -- Build files have been written to: /home/robotics/colcon_ws/build/first_project
+[1.902s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/robotics/colcon_ws/src/first_project -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/first_project
+[1.903s] Invoking command in '/home/robotics/colcon_ws/build/first_project': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[1.988s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[2.137s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:8:10:[m[K [01;31m[Kfatal error: [m[Kbunker_msgs/msg/BunkerStatus.hpp: No such file or directory
+[2.137s]     8 | #include [01;31m[K"bunker_msgs/msg/BunkerStatus.hpp"[m[K
+[2.137s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.137s] compilation terminated.
+[2.192s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[2.192s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[2.193s] gmake: *** [Makefile:146: all] Error 2
+[2.197s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

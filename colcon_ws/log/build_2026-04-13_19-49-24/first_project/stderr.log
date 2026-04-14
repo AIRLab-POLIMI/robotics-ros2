@@ -1,0 +1,17 @@
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::odometry_callback(const BunkerStatus&)[m[K’:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:60:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst BunkerStatus[m[K’ {aka ‘[01m[Kconst struct bunker_msgs::msg::BunkerStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kright_odomter[m[K’
+   60 |     double vr = msg.[01;31m[Kright_odomter[m[K;
+      |                     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:61:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst BunkerStatus[m[K’ {aka ‘[01m[Kconst struct bunker_msgs::msg::BunkerStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kleft_odomter[m[K’
+   61 |     double vl = msg.[01;31m[Kleft_odomter[m[K;
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:66:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx[m[K’ was not declared in this scope; did you mean ‘[01m[Kv[m[K’?
+   66 |     [01;31m[Kvx[m[K = (vr + vl) / 2.0;
+      |     [01;31m[K^~[m[K
+      |     [32m[Kv[m[K
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:63:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   63 |     float [01;35m[Kv[m[K = 0;
+      |           [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

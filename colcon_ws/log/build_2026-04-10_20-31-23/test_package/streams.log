@@ -1,0 +1,40 @@
+[0.019s] Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+[0.035s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.180s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.214s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.216s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.223s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.233s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.246s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.280s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.281s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.433s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.558s] -- Configuring done
+[0.569s] -- Generating done
+[0.573s] -- Build files have been written to: /home/robotics/colcon_ws/build/test_package
+[0.588s] Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/test_package -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/test_package
+[0.589s] Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/test_package -- -j22 -l22
+[0.659s] [ 50%] [32mBuilding CXX object CMakeFiles/minimal_publisher.dir/src/my_node.cpp.o[0m
+[4.552s] [100%] [32m[1mLinking CXX executable minimal_publisher[0m
+[4.760s] [100%] Built target minimal_publisher
+[4.776s] Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/test_package -- -j22 -l22
+[4.792s] Invoking command in '/home/robotics/colcon_ws/build/test_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/test_package
+[4.801s] -- Install configuration: ""
+[4.801s] -- Installing: /home/robotics/colcon_ws/install/test_package/lib/test_package/minimal_publisher
+[4.802s] -- Set runtime path of "/home/robotics/colcon_ws/install/test_package/lib/test_package/minimal_publisher" to ""
+[4.802s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/ament_index/resource_index/package_run_dependencies/test_package
+[4.802s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/ament_index/resource_index/parent_prefix_path/test_package
+[4.802s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/environment/ament_prefix_path.sh
+[4.802s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/environment/ament_prefix_path.dsv
+[4.803s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/environment/path.sh
+[4.803s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/environment/path.dsv
+[4.803s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/local_setup.bash
+[4.803s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/local_setup.sh
+[4.803s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/local_setup.zsh
+[4.804s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/local_setup.dsv
+[4.804s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/package.dsv
+[4.804s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/ament_index/resource_index/packages/test_package
+[4.805s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/cmake/test_packageConfig.cmake
+[4.805s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/cmake/test_packageConfig-version.cmake
+[4.805s] -- Installing: /home/robotics/colcon_ws/install/test_package/share/test_package/package.xml
+[4.808s] Invoked command in '/home/robotics/colcon_ws/build/test_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/test_package

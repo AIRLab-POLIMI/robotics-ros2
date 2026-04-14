@@ -1,0 +1,3 @@
+Invoking command in '/home/robotics/colcon_ws/build/custom_srv_demo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/custom_srv_demo -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/custom_srv_demo
+Invoked command in '/home/robotics/colcon_ws/build/custom_srv_demo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/custom_srv_demo -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/custom_srv_demo
+Invoking command in '/home/robotics/colcon_ws/build/custom_srv_demo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/custom_srv_demo -- -j22 -l22

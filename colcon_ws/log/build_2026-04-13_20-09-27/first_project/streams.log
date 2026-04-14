@@ -1,0 +1,23 @@
+[0.017s] Invoking command in '/home/robotics/colcon_ws/build/first_project': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[0.108s] [100%] Built target odometer
+[0.125s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.127s] Invoking command in '/home/robotics/colcon_ws/build/first_project': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
+[0.140s] -- Install configuration: ""
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+[0.141s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+[0.142s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+[0.142s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+[0.142s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+[0.142s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+[0.142s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml
+[0.145s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': AMENT_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
